@@ -1,0 +1,31 @@
+[2026-11-13 16:41:23] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-13 16:42:07] [PROCESS   ] Created PID=1 name=Abhi arrival=20 burst=30 priority=23
+[2026-11-13 16:43:14] [SYSTEM    ] MiniOS shutdown (user request)
+[2026-11-13 16:44:00] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-16 12:02:49] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-16 21:18:21] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-16 21:19:29] [PROCESS   ] Created PID=1 name=abhi arrival=545 burst=454 priority=45
+[2026-11-17 07:03:13] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-17 07:03:27] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-17 07:05:41] [FILE      ] Created file Abhi
+[2026-11-17 07:07:32] [SYSTEM    ] MiniOS shutdown (end of input)
+[2026-11-17 07:08:50] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-17 07:09:13] [FILE      ] Created file SRM
+[2026-11-17 07:10:17] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-17 07:10:25] [FILE      ] Created file s
+[2026-11-17 07:11:17] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-17 07:36:05] [SYSTEM    ] MiniOS shutdown (user request)
+[2026-11-17 07:36:10] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-17 07:36:46] [PROCESS   ] Created PID=1 name=A arrival=564 burst=457 priority=45
+[2026-11-17 07:37:48] [PROCESS   ] Created PID=2 name=BV arrival=454 burst=565 priority=54
+[2026-11-17 07:38:22] [SCHEDULING] FCFS executed: processes=2 avgTAT=738.50 avgWT=227.50
+[2026-11-17 07:38:49] [SYSTEM    ] MiniOS shutdown (user request)
+[2026-11-17 07:38:54] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-17 09:08:04] [SYSTEM    ] MiniOS shutdown (user request)
+[2026-11-17 09:12:21] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-17 09:32:27] [SYSTEM    ] MiniOS shutdown (user request)
+[2026-11-19 10:08:40] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-19 10:08:45] [SYSTEM    ] MiniOS shutdown (user request)
+[2026-11-19 10:11:30] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-19 11:44:47] [SYSTEM    ] MiniOS 1.0 startup (macOS/ARM64)
+[2026-11-19 12:04:16] [PROCESS   ] Created PID=1 name=OS arrival=564 burst=454 priority=45
