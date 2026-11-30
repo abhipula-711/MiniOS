@@ -1,5 +1,7 @@
 # MiniOS
+
 A Mini Operating System project that demonstrates fundamental OS concepts, including process management, memory management, CPU scheduling, and system operations. It provides a simplified understanding of how an operating system manages hardware and software resources.
+
 # Mini OS – Mini Operating System 💻
 
 ### Understanding the Core Concepts of Operating Systems Through C
@@ -59,11 +61,45 @@ The concepts listed above should be aligned with the modules actually implemente
 
 ## 🏗️ Operating System Architecture
 
-text           +---------------------------+           |       USER INTERFACE      |           +---------------------------+                       |           +---------------------------+           |     SYSTEM OPERATIONS     |           +---------------------------+                       |           +---------------------------+           |    PROCESS MANAGEMENT    |           +---------------------------+                       |           +---------------------------+           |     MEMORY MANAGEMENT    |           +---------------------------+                       |           +---------------------------+           |     RESOURCE MANAGEMENT  |           +---------------------------+                       |           +---------------------------+           |       HARDWARE LAYER      |           +---------------------------+ 
+```text
+┌──────────────────────────────────────┐
+│             USER INTERFACE            │
+└───────────────────┬──────────────────┘
+                    │
+┌───────────────────▼──────────────────┐
+│          SYSTEM OPERATIONS            │
+└───────────────────┬──────────────────┘
+                    │
+┌───────────────────▼──────────────────┐
+│          PROCESS MANAGEMENT           │
+├──────────────────────────────────────┤
+│            CPU SCHEDULING             │
+└───────────────────┬──────────────────┘
+                    │
+┌───────────────────▼──────────────────┐
+│           MEMORY MANAGEMENT           │
+└───────────────────┬──────────────────┘
+                    │
+┌───────────────────▼──────────────────┐
+│          RESOURCE MANAGEMENT          │
+└───────────────────┬──────────────────┘
+                    │
+┌───────────────────▼──────────────────┐
+│             HARDWARE LAYER            │
+└──────────────────────────────────────┘
+```
 
 ## 📂 Project Structure
 
-text Mini-OS/ │ ├── src/ │   └── main.c │ ├── include/ │ ├── README.md │ ├── .gitignore │ └── LICENSE 
+```text
+Mini-OS/
+├── src/
+│   └── main.c
+├── include/
+├── README.md
+├── .gitignore
+└── LICENSE
+```
 
 Modify this structure according to your actual project files.
 
@@ -79,27 +115,37 @@ Make sure you have:
 
 ### 1. Clone the Repository
 
-bash git clone YOUR_GITHUB_REPOSITORY_URL 
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
 ### 2. Navigate to the Project Directory
 
-bash cd Mini-OS 
+```bash
+cd Mini-OS
+```
 
 ### 3. Compile the Program
 
-If your project contains main.c, compile it using:
+If your project contains `main.c`, compile it using:
 
-bash gcc src/main.c -o mini_os 
+```bash
+gcc src/main.c -o mini_os
+```
 
 ### 4. Execute the Program
 
 macOS / Linux:
 
-bash ./mini_os 
+```bash
+./mini_os
+```
 
 Windows:
 
-bash mini_os.exe 
+```bash
+mini_os.exe
+```
 
 These commands apply to a standard C application. A bootable operating system requires a different compilation and execution workflow.
 
@@ -174,3 +220,4 @@ This project is intended for educational and academic purposes.
   <strong>MINI OS</strong>
   <br>
   Exploring the Fundamentals of Operating Systems Through C.
+</p>
